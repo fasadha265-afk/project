@@ -1,0 +1,5 @@
+/mdnsmap
+/mdnsmap.exe
+/mdnsmap-linux-*
+*.test
+coverage.out
